@@ -209,7 +209,14 @@ const DISCIPLINES: Discipline[] = [
         quotes: [
           'Religion kommt bei Nietzsche und in diesem ganzen Zusammenhang nur in ihrer an die Geldzivilisation angepassten Form in den Blick. Hier wäre es interessant, die kritische Perspektive der hebräischen Bibel und vor allem des Paulus ins Gespräch zu bringen. Dann würde deutlich, dass es nicht nur die Tragödien sind, die gegen die entstehende Geldzivilisation aufstehen, sondern vielmehr auch alle Religionen und Philosophien der Achsenzeit – von Amos über Buddha, Zoroaster, Laotse, Konfuzius und Jesus bis hin zu Muhammad. Das wiederum würde zeigen, dass im kulturellen Erbe von Jahrtausenden Ressourcen schlummern, die wir dringend brauchen, um langfristig eine neue Kultur des Lebens zu entwickeln. Denn das ist dringend nötig, da die herrschende westliche Geldzivilisation, unterstützt von den Medien, die das Sehen der Wirklichkeit zerstören, Erde und Menschheit in den Tod führen. Darauf weist Murrey in seinen Schlussbemerkungen hin. Ihm kommt das Verdienst zu, Hölderlin und – teilweise – Nietzsche als Bundesgenossen für die neue Kultur entdeckt zu haben.',
         ],
-        cited: <>From “Wider das Geld im Denken und Fühlen – Hölderlin und Nietzsche als Kapitalismuskritiker”</>,
+        cited: (
+  <>
+    From{" "}
+    <A href="https://namekreator.com/duchrow/">
+      “Wider das Geld im Denken und Fühlen – Hölderlin und Nietzsche als Kapitalismuskritiker”
+    </A>
+  </>
+),
         author: (
           <>
             Author of{' '}
