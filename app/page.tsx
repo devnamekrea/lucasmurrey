@@ -488,7 +488,7 @@ export default function Home() {
               controls
               preload="metadata"
               playsInline
-              poster="/images/author/portrait.jpg"
+              poster="/ordinality-poster.png"
               width="100%"
               style={{
                 width: '100%',
