@@ -474,12 +474,9 @@ export default function Home() {
           {/* Video */}
           <div
             style={{
-              position: 'sticky',
-              top: '120px',
-              zIndex: 20,
               width: '100%',
-              maxWidth: '360px',
-              margin: '-8rem 0 2rem 0',
+              maxWidth: '420px',
+              margin: '-12rem 0 2rem 0',
             }}
           >
             <video
