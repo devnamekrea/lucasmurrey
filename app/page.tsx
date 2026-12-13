@@ -471,21 +471,24 @@ export default function Home() {
             ))}
           </div>
 
-           {/* Video */}
+          {/* Video */}
           <div
             style={{
               position: 'sticky',
-              top: '20px',
-              zIndex: 10,
+              top: '80px',
+              zIndex: 20,
               width: '100%',
-              maxWidth: '420px',
-              margin: '2rem 0',
+              maxWidth: '380px',
+              margin: '1rem 0 2rem',
+              float: 'left',
+              marginRight: '2rem',
             }}
           >
             <video
               controls
-              preload="none"
+              preload="metadata"
               playsInline
+              poster="/images/author/portrait.jpg"
               width="100%"
               style={{
                 width: '100%',
