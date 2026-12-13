@@ -471,6 +471,34 @@ export default function Home() {
             ))}
           </div>
 
+           {/* Video */}
+          <div
+            style={{
+              position: 'sticky',
+              top: '20px',
+              zIndex: 10,
+              width: '100%',
+              maxWidth: '420px',
+              margin: '2rem 0',
+            }}
+          >
+            <video
+              controls
+              preload="none"
+              playsInline
+              width="100%"
+              style={{
+                width: '100%',
+                height: 'auto',
+                aspectRatio: '1712 / 1152',
+                borderRadius: '12px',
+              }}
+            >
+              <source src="/OrdinalityUnderstoodLucas_1.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
           {/* Work */}
           <p className={STEP}>my work includes, but is not limited to:</p>
           <div className={STEP}>
