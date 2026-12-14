@@ -473,7 +473,7 @@ export default function Home() {
 
           {/* Video */}
           <div
-            className="relative z-20 w-[70%] max-w-[280px] md:w-full md:max-w-[420px] -mt-64 md:-mt-80 mb-8"
+            className="relative z-20 w-[55%] max-w-[220px] md:w-full md:max-w-[420px] -mt-80 md:-mt-96 mb-8"
           >
             <video
               controls
