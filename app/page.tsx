@@ -473,7 +473,7 @@ export default function Home() {
 
           {/* Video */}
           <div
-            className="relative z-20 w-[40%] max-w-[160px] md:w-full md:max-w-[420px] -mt-48 md:-mt-48 mb-24"
+            className="relative z-20 w-[35%] max-w-[150px] md:w-full md:max-w-[420px] -mt-[36rem] md:-mt-52 mb-16"
           >
             <video
               controls
@@ -503,16 +503,10 @@ export default function Home() {
           </div>
           <div className={STEP}>
             <p>Prices vary due to Zio-Central Banks</p>
-            <p className="break-all">
-              <A href="https://zoide.io/user/lucas">https://zoide.io/user/lucas</A>
-            </p>
           </div>
           <div className={STEP}>
             <p>
-              Disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists eating us and their own
-            </p>
-            <p className="break-all">
-              <A href="https://zoide.io/user/lucas">https://zoide.io/user/lucas</A>
+              [Disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists also eating their own]
             </p>
           </div>
           <div className={STEP}>
