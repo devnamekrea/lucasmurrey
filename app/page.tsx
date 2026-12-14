@@ -473,7 +473,7 @@ export default function Home() {
 
           {/* Video */}
           <div
-            className="relative z-20 w-[36%] max-w-[155px] md:w-full md:max-w-[420px] -mt-[22rem] md:-mt-64 mb-2 md:mb-6"
+            className="relative z-20 w-[34%] max-w-[150px] md:w-full md:max-w-[420px] -mt-[28rem] md:-mt-80 mb-1 md:mb-4"
           >
             <video
               controls
@@ -494,7 +494,7 @@ export default function Home() {
           </div>
 
           {/* Work */}
-          <p className={`${STEP} mt-24 md:mt-0`}>my work includes, but is not limited to:</p>
+          <p className={`${STEP} mt-32 md:mt-0`}>my work includes, but is not limited to:</p>
                     <div className="mt-[0.8em]">
             <p>Ordinality Understood: A Brief History of NFTs, Money &amp; London</p>
             <p className="break-all">
@@ -502,11 +502,11 @@ export default function Home() {
             </p>
           </div>
           <div className="mt-[0.8em]">
-            <p>Prices vary due to Zio-Central Banks</p>
+            <p>prices vary due to Zio-Central Banks</p>
           </div>
           <div className="mt-[0.8em]">
             <p>
-              [Disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists eating us and their own]
+              [disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists eating us and their own]
             </p>
           </div>
           <div className={STEP}>
