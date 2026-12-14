@@ -473,7 +473,7 @@ export default function Home() {
 
           {/* Video */}
           <div
-            className="relative z-20 w-[40%] max-w-[160px] md:w-full md:max-w-[420px] -mt-[28rem] md:-mt-80 mb-8"
+            className="relative z-20 w-[40%] max-w-[160px] md:w-full md:max-w-[420px] -mt-64 md:-mt-64 mb-12"
           >
             <video
               controls
@@ -495,6 +495,26 @@ export default function Home() {
 
           {/* Work */}
           <p className={STEP}>my work includes, but is not limited to:</p>
+                    <div className={STEP}>
+            <p>Ordinality Understood: A Brief History of NFTs, Money &amp; London</p>
+            <p className="break-all">
+              <A href="https://zoide.io/user/lucas">https://zoide.io/user/lucas</A>
+            </p>
+          </div>
+          <div className={STEP}>
+            <p>Prices vary due to Zio-Central Banks</p>
+            <p className="break-all">
+              <A href="https://zoide.io/user/lucas">https://zoide.io/user/lucas</A>
+            </p>
+          </div>
+          <div className={STEP}>
+            <p>
+              Disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists eating us and their own
+            </p>
+            <p className="break-all">
+              <A href="https://zoide.io/user/lucas">https://zoide.io/user/lucas</A>
+            </p>
+          </div>
           <div className={STEP}>
             <p>Hölderlin’s Dionysiac Poetry</p>
             <p className="break-all">
