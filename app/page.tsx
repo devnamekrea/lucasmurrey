@@ -494,7 +494,7 @@ export default function Home() {
           </div>
 
           {/* Work */}
-          <p className={`${STEP} mt-[40rem] md:mt-0`}>my work includes, but is not limited to:</p>
+          <p className={`${STEP} mt-16 md:mt-0`}>my work includes, but is not limited to:</p>
                     <div className="mt-[0.8em]">
             <p>Ordinality Understood: A Brief History of NFTs, Money &amp; London</p>
             <p className="break-all">
