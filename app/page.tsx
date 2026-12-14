@@ -473,7 +473,7 @@ export default function Home() {
 
           {/* Video */}
           <div
-            className="relative z-20 w-[32%] max-w-[140px] md:w-full md:max-w-[420px] -mt-40 md:-mt-40 mb-8"
+            className="relative z-20 w-[38%] max-w-[160px] md:w-full md:max-w-[420px] -mt-64 md:-mt-40 mb-4 md:mb-8"
           >
             <video
               controls
@@ -494,7 +494,7 @@ export default function Home() {
           </div>
 
           {/* Work */}
-          <p className={STEP}>my work includes, but is not limited to:</p>
+          <p className={`${STEP} mt-16 md:mt-0`}>my work includes, but is not limited to:</p>
                     <div className="mt-[0.8em]">
             <p>Ordinality Understood: A Brief History of NFTs, Money &amp; London</p>
             <p className="break-all">
