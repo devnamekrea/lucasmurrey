@@ -473,7 +473,7 @@ export default function Home() {
 
           {/* Video */}
           <div
-            className="relative z-20 w-[35%] max-w-[150px] md:w-full md:max-w-[420px] -mt-[36rem] md:-mt-52 mb-16"
+            className="relative z-20 w-[32%] max-w-[140px] md:w-full md:max-w-[420px] -mt-40 md:-mt-40 mb-8"
           >
             <video
               controls
@@ -495,18 +495,18 @@ export default function Home() {
 
           {/* Work */}
           <p className={STEP}>my work includes, but is not limited to:</p>
-                    <div className={STEP}>
+                    <div className="mt-[0.8em]">
             <p>Ordinality Understood: A Brief History of NFTs, Money &amp; London</p>
             <p className="break-all">
               <A href="https://zoide.io/user/lucas">https://zoide.io/user/lucas</A>
             </p>
           </div>
-          <div className={STEP}>
+          <div className="mt-[0.8em]">
             <p>Prices vary due to Zio-Central Banks</p>
           </div>
-          <div className={STEP}>
+          <div className="mt-[0.8em]">
             <p>
-              [Disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists also eating their own]
+              [Disclaimer: I’m not going to be a victim of Herzlarian “Anti-Semitism”. Yes, Herzl, who stated that “Anti-Semitism is our friend” i.e. Anti-Semitism facilitates Zionism. I have Jewish friends, I am Irish-American – think lost tribe of Dan – and we all oppose the few money-addict Zionists eating us and their own]
             </p>
           </div>
           <div className={STEP}>
